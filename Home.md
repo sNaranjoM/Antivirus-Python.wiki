@@ -6,7 +6,7 @@ El presente trabajo fue elaborado por Steven Naranjo Mora, Luis Brenes Sanabria,
 **Servidor:** El servidor cuenta con la base de datos con las firmas de archivos registrados como peligrosos, y se mantiene esperando por peticiones. Se utilizará MD5 para calcular la firma de los archivos. Además, mantiene una base de datos con el registro de los clientes activos y los archivos que ha detectado cada uno de los clientes como peligrosos. El servidor funciona de forma centralizada.
 
 **Cliente:** El cliente se conecta al servidor al iniciar y registra su dirección IP, y el servidor le envía la base de datos de firmas. Asimismo, el cliente envía la información de los virus detectados al servidor. El cliente funciona de forma residente en cada computadora cliente y es un proceso que se ejecuta de forma indefinida.
-
+![](https://github.com/sNaranjoM/ProyectoAntivirusRedesIILuisJassonSteven/issues/1)
 ![](https://github.com/sNaranjoM/ProyectoAntivirusRedesIILuisJassonSteven/issues/1#issue-742900530)
 
  
