@@ -15,7 +15,8 @@ El presente trabajo fue elaborado por Steven Naranjo Mora, Luis Brenes Sanabria,
 Como se puede observar, tanto el cliente como el servidor cuentan con su interfaz grafica. En la parte del servidor se pueden visualizar los usuarios disponibles, y los archivos que han sido identificados como contagiados. Por otra parte el cliente cuenta con la opción de agendar un análisis, identificar un archivo como malicioso, y realizar un análisis a una carpeta destino. Así como la visualización de los resultados, en los cuales se puede observar cuales archivos están contagiados y cuales están libres, además de la lista de citas agendadas.
 
 ***
-Se utilizan las librerías:
+
+# Librerías:
 
 **1. pymysql** para la conexión con la bases de datos MySql. La versión implementada es 0.10.1 
 
