@@ -1,1 +1,2 @@
-Welcome to the ProyectoAntivirusRedesIILuisJassonSteven wiki!
+# Antivirus LSJ
+El presente trabajo fue elaborado por Steven Naranjo Mora, Luis Brenes Sanabria, Jasson Romero Ureña para el primero proyecto Proyecto de investigación y desarrollo del curso IF-6000 Redes en los negocios de la carrera Bachillerato en Informática Empresarial, Sede del Atlántico, Universidad de Costa Rica.
