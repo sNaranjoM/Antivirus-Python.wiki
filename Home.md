@@ -7,6 +7,6 @@ El presente trabajo fue elaborado por Steven Naranjo Mora, Luis Brenes Sanabria,
 
 **Cliente:** El cliente se conecta al servidor al iniciar y registra su dirección IP, y el servidor le envía la base de datos de firmas. Asimismo, el cliente envía la información de los virus detectados al servidor. El cliente funciona de forma residente en cada computadora cliente y es un proceso que se ejecuta de forma indefinida.
 
-https://github.com/sNaranjoM/ProyectoAntivirusRedesIILuisJassonSteven/issues/1#issue-742900530
+#https://github.com/sNaranjoM/ProyectoAntivirusRedesIILuisJassonSteven/issues/1#issue-742900530
 
  
