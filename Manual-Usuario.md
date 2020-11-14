@@ -20,6 +20,8 @@ Para la utilización de dicho proyecto es importante mencionar que dicho sistema
      > 3.1 Programar examen: se debe seleccionar la fecha y la hora con las barras verticales. Además seleccionar el día, mes y año por medio de una calendario que surge cuando se precio el botón de calendario. Además se debe seleccionar la carpeta a la cual se le realiza el análisis.
 
      > 3.2 Seleccionar archivo malicioso : para la simulación de archivos maliciosos, el cliente puede ingresar archivos "dañados", para esto el usuario debe seleccionar  el archivo por medio de un filechooser. Para concluir se debe seccionar el botón "Reportar"
+
+     > 3.3 Examinar capeta : Se debe seleccionar la carpeta  presionando el botón "Carpeta", y para terminar la operación de debe seleccionar el botón "Examen carpeta"  
    
  
 ![](https://github.com/sNaranjoM/ProyectoAntivirusRedesIILuisJassonSteven/blob/img/img6.PNG)
