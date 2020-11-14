@@ -15,6 +15,13 @@ El presente trabajo fue elaborado por Steven Naranjo Mora, Luis Brenes Sanabria,
 Como se puede observar, tanto el cliente como el servidor cuentan con su interfaz grafica. En la parte del servidor se pueden visualizar los usuarios disponibles, y los archivos que han sido identificados como contagiados. Por otra parte el cliente cuenta con la opción de agendar un análisis, identificar un archivo como malicioso, y realizar un análisis a una carpeta destino. Así como la visualización de los resultados, en los cuales se puede observar cuales archivos están contagiados y cuales están libres, además de la lista de citas agendadas.
 
 ***
+# IDE's y herramientas:
+
+**1. PyCharm 2020.2 (Professional Edition)** entorno de desarrollo para programación en el lenguaje python por la empresa JetBrains
+
+**2. MySQL Workbench 8.0.2** gestor de bases de datos SQL. Nombre de la base de datos: Antivirus_Proyecto_Redes2_LSJ. Alojada en el servidor de UCR - Turrialba
+
+***
 
 # Librerías:
 
